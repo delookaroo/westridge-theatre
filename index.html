@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Current Season | Westridge Theatre</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="current-season">
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">Westridge Theatre</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Current Season</a>
+        <a href="past-shows.html" class="nav-link">Past Shows</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <h1 class="page-title">Current Season</h1>
+
+    <!-- Shows are automatically rendered here from site-data.js -->
+    <section id="current-season-list" class="shows-container"></section>
+
+    <section class="audition-callout">
+      <p>
+        If you are a Westridge student that is interested in auditioning for one of the upcoming
+        shows this school year, send me an email and I'll add you to the Canvas course for that show.
+      </p>
+      <div class="director-info">
+        <p><strong>Director:</strong> Cindy Cameron</p>
+        <p><strong>Email:</strong> <a href="mailto:cynthiacameron@smsd.org">cynthiacameron@smsd.org</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Westridge Theatre &bull; Westridge Middle School Theatre Department</p>
+    </div>
+  </footer>
+
+  <script src="site-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
