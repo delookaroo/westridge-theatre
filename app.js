@@ -44,7 +44,7 @@ function renderCurrentSeason() {
 
     const auditionsLabel = document.createElement("p");
     auditionsLabel.className = "show-label";
-    auditionsLabel.textContent = "Auditions";
+    auditionsLabel.textContent = show.auditionsLabel || "Auditions";
 
     const auditionsDates = document.createElement("p");
     auditionsDates.className = "show-dates";
@@ -52,7 +52,7 @@ function renderCurrentSeason() {
 
     const showDatesLabel = document.createElement("p");
     showDatesLabel.className = "show-label";
-    showDatesLabel.textContent = "Show Dates";
+    showDatesLabel.textContent = show.showDatesLabel || "Show Dates";
 
     const showDates = document.createElement("p");
     showDates.className = "show-dates";
