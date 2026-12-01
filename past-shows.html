@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Past Shows | Westridge Theatre</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="past-shows">
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">Westridge Theatre</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Current Season</a>
+        <a href="past-shows.html" class="nav-link active">Past Shows</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <h1 class="page-title">Past Shows</h1>
+    <p class="page-intro">
+      Each of these buttons will take you to a gallery of images of the plays and musicals of the selected school year.
+    </p>
+
+    <!-- School year buttons are automatically rendered here from site-data.js -->
+    <section id="school-year-links" class="year-buttons-grid"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Westridge Theatre &bull; Westridge Middle School Theatre Department</p>
+    </div>
+  </footer>
+
+  <script src="site-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
