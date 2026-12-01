@@ -17,7 +17,9 @@
 const CURRENT_SEASON_SHOWS = [
   {
      title: "Too Ghoul for School!",
-     auditions: "Wednesday, August 19 @ 3:45 p.m.<br>Thursday, August 20 @ 3:45 p.m.<br>Auditions will be held in Room 19 after school.",
+     auditions: `Wednesday, August 19 @ 3:45 p.m.
+     Thursday, August 20 @ 3:45 p.m.
+     Auditions will be held in Room 19 after school.`,
      showDates: "Thursday, October 1 @ 7 p.m.<br>Friday, October 2 @ 7 p.m.<br>Saturday, October 3 @ 2 p.m.",
      posterImage: "images/current-season/tooghoul.png" // Example: "images/current-season/fall-play.jpg"
   },
