@@ -16,28 +16,28 @@
    ---------------------------------------------------------------------------- */
 const CURRENT_SEASON_SHOWS = [
   {
-    title: "Fall Play Title (Edit Me)",
-    auditions: "September 8 – 10, 2026 (3:30 PM – 5:00 PM)",
-    showDates: "November 5 – 7, 2026 at 7:00 PM",
-    posterImage: "" // Example: "images/current-season/fall-play.jpg"
+    title: "Too Ghoul for School!",
+    auditions: "Wednesday, August 19 @ 3:45 p.m.\nThursday, August 20 @ 3:45 p.m.\nAuditions will be held in Room 19 after school.",
+    showDates: "Thursday, October 1 @ 7 p.m.\nFriday, October 2 @ 7 p.m.\nSaturday, October 3 @ 2 p.m.",
+    posterImage: "images/current-season/tooghoul.png" // Example: "images/current-season/fall-play.jpg"
   },
   {
-    title: "Winter Production Title (Edit Me)",
-    auditions: "November 16 – 18, 2026 (3:30 PM – 5:00 PM)",
-    showDates: "January 28 – 30, 2027 at 7:00 PM",
-    posterImage: "" // Example: "images/current-season/winter-show.jpg"
+    title: "Bad Ideas for Bad Television Shows",
+    auditions: "Monday, October 5 @ 3:45 p.m.\nTuesday, October 6 @ 3:45 p.m.\nAuditions will be held in Room 19 after school.",
+    showDates: "Saturday, November 14 @ 2 p.m.\nMonday, November 16 @ 7 p.m.\nTuesday, November 17 @ 7 p.m.",
+    posterImage: "images/current-season/badideas.png" // Example: "images/current-season/winter-show.jpg"
   },
   {
-    title: "Spring Musical Title (Edit Me)",
-    auditions: "January 11 – 14, 2027 (3:30 PM – 5:30 PM)",
-    showDates: "March 25 – 27, 2027 at 7:00 PM",
-    posterImage: "" // Example: "images/current-season/spring-musical.jpg"
+    title: "Songs From Your Childhood\nMusical Revue",
+    auditions: "Wednesday, March 10 @ 3:45 p.m.\nMonday, March 22 @ 3:45 p.m.\nTuesday, March 23 @ 3:45 p.m.\nRehearsals will be held in the back gym after school.",
+    showDates: "Wednesday, March 24 @ 7 p.m.",
+    posterImage: "images/current-season/childhood.jpg" // Example: "images/current-season/spring-musical.jpg"
   },
   {
-    title: "One-Act / Showcase Title (Edit Me)",
-    auditions: "March 29 – 30, 2027 (3:30 PM – 5:00 PM)",
-    showDates: "May 13 – 14, 2027 at 7:00 PM",
-    posterImage: "" // Example: "images/current-season/spring-showcase.jpg"
+    title: "Willy Wonka Jr",
+    auditions: "Monday, January 11 @ 3:45 p.m.\nTuesday, January 12 @ 3:45 p.m.\nAuditions will be held in Room 19 after school.",
+    showDates: "Tuesday, April 27 @ 7 p.m.\nFriday, April 30 @ 7 p.m.\nSaturday, May 1 @ 2 p.m.",
+    posterImage: "images/current-season/willywonka.png" // Example: "images/current-season/spring-showcase.jpg"
   }
 ];
 
