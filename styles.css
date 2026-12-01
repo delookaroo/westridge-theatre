@@ -168,25 +168,28 @@ body {
 }
 
 .show-title {
-  font-size: 1.75rem;
-  font-weight: 800;
-  color: var(--blue-dark);
-  margin-bottom: 18px;
+   font-size: 1.75rem;
+   font-weight: 800;
+   color: var(--blue-dark);
+   margin-bottom: 18px;
+   white-space: pre-line;
 }
 
 .show-label {
-  font-size: 1.05rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.6px;
-  color: var(--black);
-  margin-top: 14px;
-  margin-bottom: 4px;
+   font-size: 1.05rem;
+   font-weight: 700;
+   text-transform: uppercase;
+   letter-spacing: 0.6px;
+   color: var(--black);
+   margin-top: 14px;
+   margin-bottom: 4px;
+   white-space: pre-line;
 }
 
 .show-dates {
-  font-size: 1.05rem;
-  color: var(--text-dark);
+   font-size: 1.05rem;
+   color: var(--text-dark);
+   white-space: pre-line;
 }
 
 .show-poster {
