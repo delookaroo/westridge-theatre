@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Westridge Theatre</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="gallery">
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">Westridge Theatre</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Current Season</a>
+        <a href="past-shows.html" class="nav-link active">Past Shows</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <a href="past-shows.html" class="back-link">&larr; Back to Past Shows</a>
+    <h1 id="gallery-year-title" class="page-title">School Year</h1>
+
+    <!-- Shows and image grids are automatically rendered here from site-data.js -->
+    <div id="gallery-shows-container"></div>
+  </main>
+
+  <!-- Lightbox popup when clicking a photo -->
+  <div id="lightbox" class="lightbox hidden" aria-hidden="true">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close image">&times;</button>
+    <button id="lightbox-prev" class="lightbox-nav lightbox-prev" aria-label="Previous image">&#10094;</button>
+    <img id="lightbox-img" src="" alt="Enlarged show photo" />
+    <button id="lightbox-next" class="lightbox-nav lightbox-next" aria-label="Next image">&#10095;</button>
+    <div id="lightbox-caption" class="lightbox-caption"></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Westridge Theatre &bull; Westridge Middle School Theatre Department</p>
+    </div>
+  </footer>
+
+  <script src="site-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
