@@ -63,19 +63,19 @@ const PAST_SHOWS_YEARS = [
     label: "2018 - 2019 School Year",
     shows: [
       {
-        title: "Show 1 Title (2018 - 2019)",
+        title: "Me, My Selfie, and I (December 2018)",
         folder: "images/past-shows/2018-2019/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["selfie1.png", "selfie2.png", "selfie3.jpg", "selfie4.jpg", "selfie5.jpg", "selfie6.jpg", "selfie7.jpg", "selfie8.jpg", "selfie9.jpg", "selfie10.jpg", "selfie11.jpg", "selfie12.jpg", "selfie13.jpg", "selfie14.jpg", "selfie15.jpg", "selfie16.jpg", "selfie17.jpg", "selfie18.jpg", "selfie19.jpg", "selfie20.jpg", "selfie21.jpg", "selfie22.jpg", "selfie23.jpg", "selfie24.jpg"]
       },
       {
-        title: "Show 2 Title (2018 - 2019)",
+        title: "​In a Grove: Four Japanese Ghost Stories (March 2019)",
         folder: "images/past-shows/2018-2019/show2/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 3 Title (2018 - 2019)",
+        title: "The Addams Family Young@Part (May 2019)",
         folder: "images/past-shows/2018-2019/show3/",
         placeholderCount: 21,
         images: []
@@ -87,13 +87,13 @@ const PAST_SHOWS_YEARS = [
     label: "2019 - 2020 School Year",
     shows: [
       {
-        title: "Show 1 Title (2019 - 2020)",
+        title: "That's Not How I Remember It (November 2019)",
         folder: "images/past-shows/2019-2020/show1/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 2 Title (2019 - 2020)",
+        title: "The Brothers Grimm Spectaculathon (February 2020)",
         folder: "images/past-shows/2019-2020/show2/",
         placeholderCount: 21,
         images: []
@@ -105,7 +105,7 @@ const PAST_SHOWS_YEARS = [
     label: "2020 - 2021 School Year",
     shows: [
       {
-        title: "Show 1 Title (2020 - 2021)",
+        title: "Bad Ideas for Bad Television Shows (May 2021)",
         folder: "images/past-shows/2020-2021/show1/",
         placeholderCount: 21,
         images: []
@@ -117,19 +117,19 @@ const PAST_SHOWS_YEARS = [
     label: "2021 - 2022 School Year",
     shows: [
       {
-        title: "Show 1 Title (2021 - 2022)",
+        title: "​The Greek Mythology Olympiaganza & Aesop's Clinic (November 2021)​",
         folder: "images/past-shows/2021-2022/show1/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 2 Title (2021 - 2022)",
+        title: "10 Ways to Survive the Zombie Apocalypse & How to Survive a Shark Attack: 21 Basic Rules (February 2022)​",
         folder: "images/past-shows/2021-2022/show2/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 3 Title (2021 - 2022)",
+        title: "The Little Mermaid Jr (May 2022)",
         folder: "images/past-shows/2021-2022/show3/",
         placeholderCount: 21,
         images: []
@@ -141,19 +141,19 @@ const PAST_SHOWS_YEARS = [
     label: "2022 - 2023 School Year",
     shows: [
       {
-        title: "Show 1 Title (2022 - 2023)",
+        title: "The Tales of Five Princesses (November 2022)",
         folder: "images/past-shows/2022-2023/show1/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 2 Title (2022 - 2023)",
+        title: "Bedtime Stories (As Told by Our Dad) (Who Messed Them Up) (December 2022)",
         folder: "images/past-shows/2022-2023/show2/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 3 Title (2022 - 2023)",
+        title: "Shrek the Musical Jr (April 2023)",
         folder: "images/past-shows/2022-2023/show3/",
         placeholderCount: 21,
         images: []
@@ -165,19 +165,19 @@ const PAST_SHOWS_YEARS = [
     label: "2023 - 2024 School Year",
     shows: [
       {
-        title: "Show 1 Title (2023 - 2024)",
+        title: "Game of Tiaras (November 2023)",
         folder: "images/past-shows/2023-2024/show1/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 2 Title (2023 - 2024)",
+        title: "Big Bad (December 2023)",
         folder: "images/past-shows/2023-2024/show2/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 3 Title (2023 - 2024)",
+        title: "The Wizard of Oz: Youth Edition (April 2024)",
         folder: "images/past-shows/2023-2024/show3/",
         placeholderCount: 21,
         images: []
@@ -189,19 +189,19 @@ const PAST_SHOWS_YEARS = [
     label: "2024 - 2025 School Year",
     shows: [
       {
-        title: "Show 1 Title (2024 - 2025)",
+        title: "Halloween Spooktaculathon (October 2024)​",
         folder: "images/past-shows/2024-2025/show1/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 2 Title (2024 - 2025)",
+        title: "Holiday Spectaculathon (December 2024)",
         folder: "images/past-shows/2024-2025/show2/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 3 Title (2024 - 2025)",
+        title: "Matilda Jr (May 2025)​",
         folder: "images/past-shows/2024-2025/show3/",
         placeholderCount: 21,
         images: []
@@ -213,19 +213,19 @@ const PAST_SHOWS_YEARS = [
     label: "2025 - 2026 School Year",
     shows: [
       {
-        title: "Show 1 Title (2025 - 2026)",
+        title: "Stage Fright (October 2025)​",
         folder: "images/past-shows/2025-2026/show1/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 2 Title (2025 - 2026)",
+        title: "The Snow Must Go On (December 2025)",
         folder: "images/past-shows/2025-2026/show2/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 3 Title (2025 - 2026)",
+        title: "Beauty and the Beast Jr (May 2026)​",
         folder: "images/past-shows/2025-2026/show3/",
         placeholderCount: 21,
         images: []
@@ -237,21 +237,21 @@ const PAST_SHOWS_YEARS = [
     label: "2026 - 2027 School Year",
     shows: [
       {
-        title: "Show 1 Title (2026 - 2027)",
+        title: "Too Ghoul for School! (October 2026)",
         folder: "images/past-shows/2026-2027/show1/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 2 Title (2026 - 2027)",
+        title: "Bad Ideas for Bad Television Shows (November 2026)",
         folder: "images/past-shows/2026-2027/show2/",
         placeholderCount: 21,
         images: []
       },
       {
-        title: "Show 3 Title (2026 - 2027)",
+        title: "Willy Wonka Jr (April 2027)",
         folder: "images/past-shows/2026-2027/show3/",
-        placeholderCount: 21,
+        placeholderCount: 20,
         images: []
       }
     ]
