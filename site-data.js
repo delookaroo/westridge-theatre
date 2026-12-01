@@ -17,30 +17,28 @@
 const CURRENT_SEASON_SHOWS = [
   {
      title: "Too Ghoul for School!",
-     auditions: `Wednesday, August 19 @ 3:45 p.m.
-     Thursday, August 20 @ 3:45 p.m.
-     Auditions will be held in Room 19 after school.`,
-     showDates: "Thursday, October 1 @ 7 p.m.<br>Friday, October 2 @ 7 p.m.<br>Saturday, October 3 @ 2 p.m.",
+     auditions: "Wednesday, August 19 @ 3:45 p.m.\nThursday, August 20 @ 3:45 p.m.\nAuditions will be held in Room 19 after school.",
+     showDates: "Thursday, October 1 @ 7 p.m.\nFriday, October 2 @ 7 p.m.\nSaturday, October 3 @ 2 p.m.",
      posterImage: "images/current-season/tooghoul.png" // Example: "images/current-season/fall-play.jpg"
   },
   {
      title: "Bad Ideas for Bad Television Shows",
-     auditions: "Monday, October 5 @ 3:45 p.m.<br>Tuesday, October 6 @ 3:45 p.m.<br>Auditions will be held in Room 19 after school.",
-     showDates: "Saturday, November 14 @ 2 p.m.<br>Monday, November 16 @ 7 p.m.<br>Tuesday, November 17 @ 7 p.m.",
+     auditions: "Monday, October 5 @ 3:45 p.m.\nTuesday, October 6 @ 3:45 p.m.\nAuditions will be held in Room 19 after school.",
+     showDates: "Saturday, November 14 @ 2 p.m.\nMonday, November 16 @ 7 p.m.\nTuesday, November 17 @ 7 p.m.",
      posterImage: "images/current-season/badideas.png" // Example: "images/current-season/winter-show.jpg"
   },
   {
-     title: "Songs From Your Childhood<br>Musical Revue",
+     title: "Songs From Your Childhood\nMusical Revue",
      auditionsLabel: "Rehearsals",
-     auditions: "Wednesday, March 10 @ 3:45 p.m.<br>Monday, March 22 @ 3:45 p.m.<br>Tuesday, March 23 @ 3:45 p.m.<br>Rehearsals will be held in the back gym after school.",
+     auditions: "Wednesday, March 10 @ 3:45 p.m.\nMonday, March 22 @ 3:45 p.m.\nTuesday, March 23 @ 3:45 p.m.\nRehearsals will be held in the back gym after school.",
      showDatesLabel: "Show Date",
      showDates: "Wednesday, March 24 @ 7 p.m.",
      posterImage: "images/current-season/childhood.jpg" // Example: "images/current-season/spring-musical.jpg"
   },
   {
      title: "Willy Wonka Jr",
-     auditions: "Monday, January 11 @ 3:45 p.m.<br>Tuesday, January 12 @ 3:45 p.m.<br>Auditions will be held in Room 19 after school.",
-     showDates: "Tuesday, April 27 @ 7 p.m.<br>Friday, April 30 @ 7 p.m.<br>Saturday, May 1 @ 2 p.m.",
+     auditions: "Monday, January 11 @ 3:45 p.m.\nTuesday, January 12 @ 3:45 p.m.\nAuditions will be held in Room 19 after school.",
+     showDates: "Tuesday, April 27 @ 7 p.m.\nFriday, April 30 @ 7 p.m.\nSaturday, May 1 @ 2 p.m.",
      posterImage: "images/current-season/willywonka.png" // Example: "images/current-season/spring-showcase.jpg"
   }
 ];
