@@ -139,8 +139,8 @@ function renderSchoolYearGallery() {
     const hasRealImages = Array.isArray(show.images) && show.images.length > 0;
     const totalSlots = hasRealImages
       ? show.images.length
-      : Math.max(show.placeholderCount || 21, 21);
-
+      : (show.placeholderCount !== undefined ? show.placeholderCount : 21);
+    
     for (let i = 0; i < totalSlots; i++) {
       const item = document.createElement("div");
       item.className = "gallery-item";
