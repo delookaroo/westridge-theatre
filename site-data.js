@@ -150,13 +150,13 @@ const PAST_SHOWS_YEARS = [
         title: "Bedtime Stories (As Told by Our Dad) (Who Messed Them Up) (December 2022)",
         folder: "images/past-shows/2022-2023/show2/",
         placeholderCount: 21,
-        images: ["bedtime1.jpg", "bedtime2.png", "bedtime3.jpg", "bedtime4.jpg", "bedtime5.jpg", "bedtime6.jpg", "bedtime7.jpg", "bedtime8.jpg", "bedtime9.jpg", "bedtime10.jpg", "bedtime11.jpg", "bedtime12.jpg", "bedtime13.jpg", "bedtime14.jpg", "bedtime15.jpg", "bedtime16.jpg", "bedtime17.jpg", "bedtime18.jpg", "bedtime19.jpg", "bedtime20.jpg", "bedtime21.jpg", "bedtime22.jpg"]
+        images: ["bedtime1.jpg", "bedtime2.png", "bedtime3.jpg", "bedtime4.jpg", "bedtime5.jpg", "bedtime6.jpg", "bedtime7.jpg", "bedtime8.jpg", "bedtime9.JPG", "bedtime10.jpg", "bedtime11.jpg", "bedtime12.jpg", "bedtime13.jpg", "bedtime14.jpg", "bedtime15.jpg", "bedtime16.jpg", "bedtime17.jpg", "bedtime18.jpg", "bedtime19.jpg", "bedtime20.jpg", "bedtime21.jpg", "bedtime22.jpg"]
       },
       {
         title: "Shrek the Musical Jr (April 2023)",
         folder: "images/past-shows/2022-2023/show3/",
         placeholderCount: 21,
-        images: ["shrek1.png", "shrek2.jpg", "shrek3.jpg", "shrek4.jpg", "shrek5.jpg", "shrek6.jpg", "shrek7.jpg", "shrek8.jpg", "shrek9.jpg", "shrek10.jpg", "shrek11.jpg", "shrek12.jpg", "shrek13.jpg", "shrek14.jpg", "shrek15.jpg", "shrek16.jpg", "shrek17.jpg", "shrek18.jpg", "shrek19.jpg", "shrek20.jpg", "shrek21.jpg", "shrek22.jpg", "shrek23.jpg", "shrek24.jpg"]
+        images: ["shrek1.png", "shrek2.jpg", "shrek3.jpg", "shrek5.jpg", "shrek6.jpg", "shrek7.jpg", "shrek8.jpg", "shrek9.jpg", "shrek10.jpg", "shrek11.jpg", "shrek12.jpg", "shrek13.jpg", "shrek14.jpg", "shrek15.jpg", "shrek16.jpg", "shrek17.jpg", "shrek18.jpg", "shrek19.jpg", "shrek20.jpg", "shrek21.jpg", "shrek22.jpg", "shrek23.jpg", "shrek24.jpg"]
       }
     ]
   },
