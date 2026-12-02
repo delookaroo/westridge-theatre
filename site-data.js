@@ -78,7 +78,7 @@ const PAST_SHOWS_YEARS = [
         title: "The Addams Family Young@Part (May 2019)",
         folder: "images/past-shows/2018-2019/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["addams1.jpg", "addams2.jpg", "addams3.jpg", "addams4.jpg", "addams5.jpg", "addams6.jpg", "addams7.JPG", "addams8.JPG", "addams9.jpg", "addams10.jpg", "addams11.jpg", "addams12.jpg", "addams13.jpg", "addams14.jpg", "addams15.jpg", "addams16.jpg", "addams17.jpg", "addams18.jpg", "addams19.jpg", "addams20.jpg", "addams21.jpg"]
       }
     ]
   },
@@ -90,13 +90,13 @@ const PAST_SHOWS_YEARS = [
         title: "That's Not How I Remember It (November 2019)",
         folder: "images/past-shows/2019-2020/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["remember1.jpg", "remember2.jpg", "remember3.jpg", "remember4.jpg", "remember5.jpg", "remember6.jpg", "remember7.jpg", "remember8.jpg", "remember9.jpg", "remember10.jpg", "remember11.jpg", "remember12.jpg", "remember13.jpg", "remember14.jpg", "remember15.jpg", "remember16.jpg", "remember17.jpg", "remember18.jpg", "remember19.jpg", "remember20.jpg", "remember21.jpg"]
       },
       {
         title: "The Brothers Grimm Spectaculathon (February 2020)",
         folder: "images/past-shows/2019-2020/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["grimm1.jpg", "grimm2.jpg", "grimm3.jpg", "grimm4.jpg", "grimm5.jpg", "grimm6.jpg", "grimm7.jpg", "grimm8.jpg", "grimm9.jpg", "grimm10.jpg", "grimm11.jpg", "grimm12.jpg", "grimm13.jpg", "grimm14.jpg", "grimm15.jpg", "grimm16.jpg", "grimm17.JPG", "grimm18.jpg", "grimm19.jpg", "grimm20.JPG", "grimm21.jpg", "grimm22.JPG", "grimm23.JPG", "grimm24.jpg"]
       }
     ]
   },
@@ -108,7 +108,7 @@ const PAST_SHOWS_YEARS = [
         title: "Bad Ideas for Bad Television Shows (May 2021)",
         folder: "images/past-shows/2020-2021/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["tv1.png", "tv2.jpg", "tv3.jpg", "tv4.jpg", "tv5.jpg", "tv6.jpg", "tv7.jpg", "tv8.jpg", "tv9.jpg", "tv10.jpg", "tv11.jpg", "tv12.jpg", "tv13.jpg", "tv14.jpg", "tv15.jpg", "tv16.jpg", "tv17.jpg", "tv18.jpg", "tv19.jpg", "tv20.jpg", "tv21.jpg"]
       }
     ]
   },
@@ -120,19 +120,19 @@ const PAST_SHOWS_YEARS = [
         title: "​The Greek Mythology Olympiaganza & Aesop's Clinic (November 2021)​",
         folder: "images/past-shows/2021-2022/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["greek1.png", "greek2.jpg", "greek3.jpg", "greek4.jpg", "greek5.jpg", "greek6.jpg", "greek7.jpg", "greek8.jpg", "greek9.jpg", "greek10.jpg", "greek11.jpg", "greek12.jpg", "greek13.png", "greek14.jpg", "greek15.jpg", "greek16.jpg", "greek17.jpg", "greek18.jpg", "greek19.jpg", "greek20.JPG", "greek21.jpg", "greek22.jpg", "greek23.jpg"]
       },
       {
         title: "10 Ways to Survive the Zombie Apocalypse & How to Survive a Shark Attack: 21 Basic Rules (February 2022)​",
         folder: "images/past-shows/2021-2022/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["shark1.png", "shark2.jpg", "shark3.jpg", "shark4.jpg", "shark5.jpg", "shark6.jpg", "shark7.jpg", "shark8.jpg", "shark9.jpg", "shark10.jpg", "shark11.jpg", "shark12.jpg", "shark13.jpg", "shark14.jpg", "shark15.jpg", "shark16.jpg", "shark17.jpg", "shark18.jpg", "shark19.jpg", "shark20.jpg", "shark21.jpg", "shark22.jpg"]
       },
       {
         title: "The Little Mermaid Jr (May 2022)",
         folder: "images/past-shows/2021-2022/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["mermaid1.jpg", "mermaid2.jpg", "mermaid3.JPG", "mermaid4.jpg", "mermaid5.jpg", "mermaid6.jpg", "mermaid7.jpg", "mermaid8.jpg", "mermaid9.jpg", "mermaid10.jpg", "mermaid11.jpg", "mermaid12.jpg", "mermaid13.jpg", "mermaid14.jpg", "mermaid15.jpg", "mermaid16.jpg", "mermaid17.jpg", "mermaid18.jpg", "mermaid19.jpg", "mermaid20.jpg", "mermaid21.jpg", "mermaid22.jpg"]
       }
     ]
   },
@@ -144,19 +144,19 @@ const PAST_SHOWS_YEARS = [
         title: "The Tales of Five Princesses (November 2022)",
         folder: "images/past-shows/2022-2023/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["princess1.png", "princess2.jpg", "princess3.jpg", "princess4.jpg", "princess5.jpg", "princess6.jpg", "princess7.jpg", "princess8.jpg", "princess9.jpg", "princess10.jpg", "princess11.jpg", "princess12.jpg", "princess13.jpg", "princess14.jpg", "princess15.jpg", "princess16.jpg", "princess17.jpg", "princess18.jpg", "princess19.jpg", "princess20.jpg", "princess21.jpg"]
       },
       {
         title: "Bedtime Stories (As Told by Our Dad) (Who Messed Them Up) (December 2022)",
         folder: "images/past-shows/2022-2023/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["bedtime1.jpg", "bedtime2.png", "bedtime3.jpg", "bedtime4.jpg", "bedtime5.jpg", "bedtime6.jpg", "bedtime7.jpg", "bedtime8.jpg", "bedtime9.jpg", "bedtime10.jpg", "bedtime11.jpg", "bedtime12.jpg", "bedtime13.jpg", "bedtime14.jpg", "bedtime15.jpg", "bedtime16.jpg", "bedtime17.jpg", "bedtime18.jpg", "bedtime19.jpg", "bedtime20.jpg", "bedtime21.jpg", "bedtime22.jpg"]
       },
       {
         title: "Shrek the Musical Jr (April 2023)",
         folder: "images/past-shows/2022-2023/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["shrek1.png", "shrek2.jpg", "shrek3.jpg", "shrek4.jpg", "shrek5.jpg", "shrek6.jpg", "shrek7.jpg", "shrek8.jpg", "shrek9.jpg", "shrek10.jpg", "shrek11.jpg", "shrek12.jpg", "shrek13.jpg", "shrek14.jpg", "shrek15.jpg", "shrek16.jpg", "shrek17.jpg", "shrek18.jpg", "shrek19.jpg", "shrek20.jpg", "shrek21.jpg", "shrek22.jpg", "shrek23.jpg", "shrek24.jpg"]
       }
     ]
   },
@@ -168,19 +168,19 @@ const PAST_SHOWS_YEARS = [
         title: "Game of Tiaras (November 2023)",
         folder: "images/past-shows/2023-2024/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["tiaras1.jpg", "tiaras2.jpg", "tiaras3.jpg", "tiaras4.jpg", "tiaras5.jpg", "tiaras6.jpg", "tiaras7.jpg", "tiaras8.jpg", "tiaras9.jpg", "tiaras10.jpg", "tiaras11.jpg", "tiaras12.jpg", "tiaras13.jpg", "tiaras14.jpg", "tiaras15.jpg", "tiaras16.jpg", "tiaras17.jpg", "tiaras18.jpg", "tiaras19.jpg", "tiaras20.jpg", "tiaras21.jpg"]
       },
       {
         title: "Big Bad (December 2023)",
         folder: "images/past-shows/2023-2024/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["bad1.png", "bad2.png", "bad3.jpg", "bad4.jpg", "bad5.jpg", "bad6.jpg", "bad7.jpg", "bad8.jpg", "bad9.jpg", "bad10.jpg", "bad11.jpg", "bad12.jpg", "bad13.jpg", "bad14.jpg", "bad15.jpg", "bad16.jpg", "bad17.jpg", "bad18.jpg", "bad19.jpg", "bad20.jpg", "bad21.jpg", "bad22.jpg"]
       },
       {
         title: "The Wizard of Oz: Youth Edition (April 2024)",
         folder: "images/past-shows/2023-2024/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["oz1.jpg", "oz2.jpg", "oz3.jpg", "oz4.jpg", "oz5.jpg", "oz6.jpg", "oz7.jpg", "oz8.jpg", "oz9.jpg", "oz10.jpg", "oz11.jpg", "oz12.jpg", "oz13.jpg", "oz14.jpg", "oz15.jpg", "oz16.jpg", "oz17.jpg", "oz18.jpg", "oz19.jpg", "oz20.jpg", "oz21.jpg", "oz22.jpg", "oz23.jpg", "oz24.jpg", "oz25.jpg", "oz26.jpg"]
       }
     ]
   },
@@ -192,19 +192,19 @@ const PAST_SHOWS_YEARS = [
         title: "Halloween Spooktaculathon (October 2024)​",
         folder: "images/past-shows/2024-2025/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["halloween1.png", "halloween2.jpg", "halloween3.jpg", "halloween4.jpg", "halloween5.jpg", "halloween6.jpg", "halloween7.jpg", "halloween8.jpg", "halloween9.jpg", "halloween10.jpg", "halloween11.jpg", "halloween12.jpg", "halloween13.jpg", "halloween14.jpg", "halloween15.jpg", "halloween16.jpg", "halloween17.jpg", "halloween18.jpg", "halloween19.jpg", "halloween20.jpg", "halloween21.jpg"]
       },
       {
         title: "Holiday Spectaculathon (December 2024)",
         folder: "images/past-shows/2024-2025/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["holiday1.png", "holiday2.jpg", "holiday3.jpg", "holiday4.jpg", "holiday5.jpg", "holiday6.jpg", "holiday7.jpg", "holiday8.jpg", "holiday9.jpg", "holiday10.jpg", "holiday11.jpg", "holiday12.jpg", "holiday13.jpg", "holiday14.jpg", "holiday15.jpg", "holiday16.jpg", "holiday17.jpg", "holiday18.jpg", "holiday19.jpg", "holiday20.jpg", "holiday21.jpg", "holiday22.jpg"]
       },
       {
         title: "Matilda Jr (May 2025)​",
         folder: "images/past-shows/2024-2025/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["matilda1.jpg", "matilda2.png", "matilda3.jpg", "matilda4.jpg", "matilda5.jpg", "matilda6.jpg", "matilda7.jpg", "matilda8.jpg", "matilda9.jpg", "matilda10.jpg", "matilda11.jpg", "matilda12.jpg", "matilda13.jpg", "matilda14.jpg", "matilda15.jpg", "matilda16.jpg", "matilda17.jpg", "matilda18.jpg", "matilda19.jpg", "matilda20.jpg", "matilda21.jpg", "matilda22.jpg", "matilda23.jpg"]
       }
     ]
   },
@@ -216,19 +216,19 @@ const PAST_SHOWS_YEARS = [
         title: "Stage Fright (October 2025)​",
         folder: "images/past-shows/2025-2026/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["fright1.png", "fright2.jpg", "fright3.jpg", "fright4.jpg", "fright5.jpg", "fright6.jpg", "fright7.jpg", "fright8.jpg", "fright9.jpg", "fright10.jpg", "fright11.jpg", "fright12.jpg", "fright13.jpg", "fright14.jpg", "fright15.jpg", "fright16.jpg", "fright17.jpg", "fright18.jpg", "fright19.jpg", "fright20.jpg", "fright21.jpg"]
       },
       {
         title: "The Snow Must Go On (December 2025)",
         folder: "images/past-shows/2025-2026/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["snow1.jpg", "snow2.jpg", "snow3.jpg", "snow4.jpg", "snow5.jpg", "snow6.jpg", "snow7.jpg", "snow8.jpg", "snow9.jpg", "snow10.jpg", "snow11.jpg", "snow12.jpg", "snow13.jpg", "snow14.jpg", "snow15.jpg", "snow16.jpg", "snow17.jpg", "snow18.jpg", "snow19.jpg", "snow20.jpg", "snow21.jpg"]
       },
       {
         title: "Beauty and the Beast Jr (May 2026)​",
         folder: "images/past-shows/2025-2026/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["beast1.png", "beast2.jpg", "beast3.jpg", "beast4.jpg", "beast5.jpg", "beast6.jpg", "beast7.jpg", "beast8.jpg", "beast9.jpg", "beast10.jpg", "beast11.jpg", "beast12.jpg", "beast13.jpg", "beast14.jpg", "beast15.jpg", "beast16.jpg", "beast17.jpg", "beast18.jpg", "beast19.jpg", "beast20.jpg", "beast21.jpg"]
       }
     ]
   },
@@ -240,19 +240,19 @@ const PAST_SHOWS_YEARS = [
         title: "Too Ghoul for School! (October 2026)",
         folder: "images/past-shows/2026-2027/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["ghoul1.png", "ghoul2.jpg", "ghoul3.jpg", "ghoul4.jpg", "ghoul5.jpg", "ghoul6.jpg", "ghoul7.jpg", "ghoul8.jpg", "ghoul9.jpg", "ghoul10.jpg", "ghoul11.jpg", "ghoul12.jpg", "ghoul13.jpg", "ghoul14.jpg", "ghoul15.jpg", "ghoul16.jpg", "ghoul17.jpg", "ghoul18.jpg", "ghoul19.jpg", "ghoul20.jpg", "ghoul21.jpg"]
       },
       {
         title: "Bad Ideas for Bad Television Shows (November 2026)",
         folder: "images/past-shows/2026-2027/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["ideas1.png", "ideas2.jpg", "ideas3.jpg", "ideas4.png", "ideas5.png", "ideas6.png", "ideas7.png", "ideas8.png", "ideas9.png", "ideas10.png", "ideas11.png", "ideas12.png", "ideas13.png", "ideas14.png", "ideas15.png", "ideas16.png", "ideas17.png", "ideas18.png", "ideas19.png", "ideas20.png", "ideas21.png", "ideas22.png", "ideas23.jpg"]
       },
       {
         title: "Willy Wonka Jr (April 2027)",
         folder: "images/past-shows/2026-2027/show3/",
         placeholderCount: 0,
-        images: []
+        images: ["wonka1.png"]
       }
     ]
   }
