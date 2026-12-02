@@ -72,7 +72,7 @@ const PAST_SHOWS_YEARS = [
         title: "​In a Grove: Four Japanese Ghost Stories (March 2019)",
         folder: "images/past-shows/2018-2019/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["ghost1.jpg", "ghost2.jpg", "ghost3.jpg", "ghost4.jpg", "ghost5.jpg", "ghost6.jpg", "ghost7.jpg", "ghost8.jpg", "ghost9.jpg", "ghost10.jpg", "ghost11.jpg", "ghost12.jpg", "ghost13.jpg", "ghost14.jpg", "ghost15.jpg", "ghost16.jpg", "ghost17.jpg", "ghost18.jpg", "ghost19.jpg", "ghost20.jpg", "ghost21.jpg", "ghost22.jpg"]
       },
       {
         title: "The Addams Family Young@Part (May 2019)",
