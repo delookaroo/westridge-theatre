@@ -90,7 +90,7 @@ const PAST_SHOWS_YEARS = [
         title: "That's Not How I Remember It (November 2019)",
         folder: "images/past-shows/2019-2020/show1/",
         placeholderCount: 21,
-        images: ["remember1.jpg", "remember2.jpg", "remember3.jpg", "remember4.jpg", "remember5.jpg", "remember6.jpg", "remember7.jpg", "remember8.jpg", "remember9.jpg", "remember10.jpg", "remember11.jpg", "remember12.jpg", "remember13.jpg", "remember14.jpg", "remember15.jpg", "remember16.jpg", "remember17.jpg", "remember18.jpg", "remember19.jpg", "remember20.jpg", "remember21.jpg"]
+        images: ["remember1.jpg", "remember2.jpg", "remember3.jpg", "remember4.jpg", "remember5.jpg", "remember6.jpg", "remember7.jpg", "remember8.jpg", "remember9.jpg", "remember10.jpg", "remember11.jpg", "remember12.JPG", "remember13.jpg", "remember14.jpg", "remember15.JPG", "remember16.jpg", "remember17.jpg", "remember18.jpg", "remember19.jpg", "remember20.jpg", "remember21.jpg"]
       },
       {
         title: "The Brothers Grimm Spectaculathon (February 2020)",
