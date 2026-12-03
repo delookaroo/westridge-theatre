@@ -285,7 +285,7 @@ const PAST_SHOWS_YEARS = [
         images: ["joseph1.jpg", "joseph2.jpg", "joseph3.jpg", "joseph4.jpg", "joseph5.jpg", "joseph6.jpg", "joseph7.jpg", "joseph8.jpg", "joseph9.jpg", "joseph10.jpg", "joseph11.jpg"]
       },
       {
-        title: "Bedtime Stories (As Told By Our Dad) (Who Messed Them Up) (Performance 2 Showcase) (May 2018)",
+        title: "Bedtime Stories (As Told by Our Dad) (Who Messed Them Up) (Performance 2 Showcase) (May 2018)",
         folder: "images/past-shows/2017-2018/show4/",
         placeholderCount: 21,
         images: ["bed1.jpeg", "bed2.jpg", "bed3.jpg", "bed4.jpg", "bed5.jpg", "bed6.jpg", "bed7.jpg", "bed8.jpg", "bed9.jpg"]
