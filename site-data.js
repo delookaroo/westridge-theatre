@@ -22,7 +22,7 @@ const CURRENT_SEASON_SHOWS = [
      posterImage: "images/current-season/tooghoul.png" // Example: "images/current-season/fall-play.jpg"
   },
   {
-     title: "Bad Ideas for Bad Television Shows",
+     title: "Bad Ideas for Bad \nTelevision Shows",
      auditions: "Monday, October 5 @ 3:45 p.m.\nTuesday, October 6 @ 3:45 p.m.\nAuditions will be held in Room 19 after school.",
      showDates: "Saturday, November 14 @ 2 p.m.\nMonday, November 16 @ 7 p.m.\nTuesday, November 17 @ 7 p.m.",
      posterImage: "images/current-season/badideas.png" // Example: "images/current-season/winter-show.jpg"
