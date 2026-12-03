@@ -66,7 +66,7 @@ const PAST_SHOWS_YEARS = [
         title: "Once Upon a Mattress (May 2009)",
         folder: "images/past-shows/2008-2009/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["mattress1.jpg", "mattress2.jpg", "mattress3.jpg", "mattress4.jpg", "mattress5.jpg", "mattress6.jpg", "mattress7.jpg", "mattress8.jpg", "mattress9.jpg", "mattress10.jpg", "mattress11.jpg", "mattress12.jpg", "mattress13.jpg", "mattress14.jpg", "mattress15.jpg", "mattress16.jpg", "mattress17.jpg", "mattress18.jpg", "mattress19.jpg", "mattress20.jpg", "mattress21.jpg"]
       }
     ]
    },
@@ -78,13 +78,13 @@ const PAST_SHOWS_YEARS = [
         title: "Bocón (January 2010)",
         folder: "images/past-shows/2009-2010/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["bocon1.jpg"]
       },
       {
         title: "​Into the Woods Jr (May 2010)",
         folder: "images/past-shows/2009-2010/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["woods1.jpg", "woods2.jpg", "woods3.jpg", "woods4.jpg", "woods5.jpg", "woods6.jpg", "woods7.jpg", "woods8.jpg", "woods9.jpg", "woods10.jpg", "woods11.jpg", "woods12.jpg", "woods13.jpg", "woods14.jpg", "woods15.jpg", "woods16.jpg", "woods17.jpg", "woods18.jpg", "woods19.jpg", "woods20.jpg", "woods21.jpg", "woods22.jpg"]
       }
     ]
    },
@@ -96,19 +96,19 @@ const PAST_SHOWS_YEARS = [
         title: "Nothing Says I Love You Like Bad Poetry (October 2010)",
         folder: "images/past-shows/2010-2011/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["poetry1.jpg"]
       },
       {
         title: "​The Jellybean Conspiracy (January 2011)",
         folder: "images/past-shows/2010-2011/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["jellybean1.jpg"]
       },
       {
         title: "The Music Man Junior (May 2011)",
         folder: "images/past-shows/2010-2011/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["musicman1.jpg"]
       }
     ]
    },
@@ -120,19 +120,19 @@ const PAST_SHOWS_YEARS = [
         title: "Thank You for Flushing My Head in the Toilet (October 2011)",
         folder: "images/past-shows/2011-2012/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["toilet1.jpg"]
       },
       {
         title: "​Walk, Don't Ride! (January 2012)",
         folder: "images/past-shows/2011-2012/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["walk1.jpg", "walk2.jpg"]
       },
       {
         title: "Seussical the Musical Jr (May 2012)",
         folder: "images/past-shows/2011-2012/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["seuss1.jpg", "seuss2.jpg", "seuss3.jpg", "seuss4.jpg", "seuss5.jpg", "seuss6.jpg", "seuss7.jpg", "seuss8.jpg", "seuss9.jpg", "seuss10.jpg", "seuss11.jpg", "seuss12.jpg", "seuss13.jpg", "seuss14.jpg", "seuss15.jpg", "seuss16.jpg", "seuss17.jpg", "seuss18.jpg", "seuss19.jpg", "seuss20.jpg", "seuss21.jpg", "seuss22.jfif", "seuss23.jpg"]
       }
     ]
    },
@@ -144,19 +144,19 @@ const PAST_SHOWS_YEARS = [
         title: "Darcy's Cinematic Life (October 2012)",
         folder: "images/past-shows/2012-2013/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["darcy1.jpg", "darcy2.jpg", "darcy3.jpg", "darcy4.jpg", "darcy5.jpg", "darcy6.jpg", "darcy7.jpg", "darcy8.jpg", "darcy9.jpg", "darcy10.jpg", "darcy11.jpg", "darcy12.jpg", "darcy13.jpg", "darcy14.jpg", "darcy15.jpg", "darcy16.jpg", "darcy17.jpg", "darcy18.jpg", "darcy19.jpg", "darcy20.jpg", "darcy21.jpg"]
       },
       {
         title: "​Lilies in the Valley (January 2013)",
         folder: "images/past-shows/2012-2013/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["lilies1.jpg", "lilies2.jpg", "lilies3.jpg", "lilies4.jpg", "lilies5.jpg", "lilies6.jpg", "lilies7.jpg", "lilies8.jpg", "lilies9.jpg", "lilies10.jpg", "lilies11.jpg", "lilies12.jpg", "lilies13.jpg", "lilies14.jpg", "lilies15.jpg", "lilies16.jpg", "lilies17.jpg", "lilies18.jpg", "lilies19.jpg", "lilies20.jpg", "lilies21.jpg", "lilies22.jpg"]
       },
       {
         title: "Oklahoma (May 2013)",
         folder: "images/past-shows/2012-2013/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["oklahoma1.jpeg", "oklahoma2.jpg", "oklahoma3.jpg", "oklahoma4.jpg", "oklahoma5.jpg", "oklahoma6.jpg", "oklahoma7.jpg", "oklahoma8.jpg", "oklahoma9.jpg", "oklahoma10.jpg", "oklahoma11.jpg", "oklahoma12.jpg", "oklahoma13.jpg", "oklahoma14.jpg", "oklahoma15.jpg", "oklahoma16.jpg", "oklahoma17.jpg", "oklahoma18.jpg", "oklahoma19.jpg", "oklahoma20.jpg", "oklahoma21.jpg", "oklahoma22.jpg", "oklahoma23.jpg", "oklahoma24.jpg", "oklahoma25.jpg", "oklahoma26.jpg"]
       }
     ]
    },
@@ -168,19 +168,19 @@ const PAST_SHOWS_YEARS = [
         title: "Café Murder (October 2013)",
         folder: "images/past-shows/2013-2014/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["cafe1.jpg"]
       },
       {
         title: "​Gran's Guide to Taking Down an Ogre (February 2014)",
         folder: "images/past-shows/2013-2014/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["gran1.jpg", "gran2.jpg", "gran3.jpg", "gran4.jpg", "gran5.jpg", "gran6.jpg", "gran7.jpg", "gran8.jpg", "gran9.jpg", "gran10.jpg", "gran11.jpg", "gran12.jpg", "gran13.jpg", "gran14.jpg", "gran15.jpg", "gran16.jpg", "gran17.jpg", "gran18.jpg", "gran19.jpg", "gran20.jpg", "gran21.jpg"]
       },
       {
         title: "You're a Good Man, Charlie Brown (May 2014)",
         folder: "images/past-shows/2013-2014/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["charlie1.png", "charlie2.jpg", "charlie3.jpg", "charlie4.jpg", "charlie5.jpg"]
       }
     ]
    },
@@ -192,19 +192,19 @@ const PAST_SHOWS_YEARS = [
         title: "I Hate Shakespeare (October 2014)",
         folder: "images/past-shows/2014-2015/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["shakespeare1.jpg", "shakespeare2.jpg", "shakespeare3.jpg", "shakespeare4.jpg", "shakespeare5.jpg", "shakespeare6.jpg", "shakespeare7.jpg", "shakespeare8.jpg", "shakespeare9.jpg", "shakespeare10.jpg", "shakespeare11.jpg", "shakespeare12.jpg", "shakespeare13.jpg", "shakespeare14.jpg", "shakespeare15.jpg", "shakespeare16.jpg", "shakespeare17.jpg", "shakespeare18.jpg", "shakespeare19.jpg", "shakespeare20.jpg", "shakespeare21.jpg"]
       },
       {
         title: "​Unplugged (January 2015)",
         folder: "images/past-shows/2014-2015/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["unplug1.jpg", "unplug2.jpg", "unplug3.jpg", "unplug4.jpg", "unplug5.jpg", "unplug6.jpg", "unplug7.jpg", "unplug8.jpg", "unplug9.jpg", "unplug10.jpg", "unplug11.jpg", "unplug12.jpg", "unplug13.jpg", "unplug14.jpg", "unplug15.jpg", "unplug16.jpg", "unplug17.jpg", "unplug18.jpg", "unplug19.jpg", "unplug20.jpg", "unplug21.jpg", "unplug22.jpg", "unplug23.jpg", "unplug24.jpg", "unplug25.jpg"]
       },
       {
         title: "Xanadu (May 2015)",
         folder: "images/past-shows/2014-2015/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["xanadu1.jpg", "xanadu2.jfif", "xanadu3.jpg", "xanadu4.jpg", "xanadu5.jpg", "xanadu6.jpg", "xanadu7.jpg", "xanadu8.jpg", "xanadu9.jpg", "xanadu10.jpg", "xanadu11.jpg", "xanadu12.jpg", "xanadu13.jpg", "xanadu14.jpg", "xanadu15.jpg", "xanadu16.jpg", "xanadu17.jpg", "xanadu18.jpg", "xanadu19.jpg"]
       }
     ]
    },
@@ -216,19 +216,19 @@ const PAST_SHOWS_YEARS = [
         title: "30 Reasons Not to Be in a Play (October 2015)",
         folder: "images/past-shows/2015-2016/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["reasons1.jpg", "reasons2.jpg", "reasons3.jpg", "reasons4.jpg", "reasons5.jpg", "reasons6.jpg", "reasons7.jpg", "reasons8.jpg", "reasons9.jpg"]
       },
       {
         title: "​We Share a Language (February 2016)",
         folder: "images/past-shows/2015-2016/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["share1.jfif", "share2.jpg", "share3.jpg", "share4.jpg", "share5.jpg", "share6.jpg", "share7.jpg", "share8.jpg", "share9.jpg", "share10.jpg", "share11.jpg", "share12.jpg"]
       },
       {
         title: "The Lion King Jr (May 2016)",
         folder: "images/past-shows/2015-2016/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["lion1.png", "lion2.jpg", "lion3.jpg", "lion4.jpg", "lion5.jpg", "lion6.jpg", "lion7.jpg", "lion8.jpg", "lion9.jpg", "lion10.jpg", "lion11.jpg", "lion12.jpg", "lion13.jpg", "lion14.jpg", "lion15.jpg", "lion16.jpg", "lion17.jpg", "lion18.jpg", "lion19.jpg", "lion20.jpg", "lion21.jpg", "lion22.jpg", "lion23.jpg"]
       }
     ]
    },
@@ -240,25 +240,25 @@ const PAST_SHOWS_YEARS = [
         title: "10 Ways to Survive the Zombie Apocalypse (October 2016)",
         folder: "images/past-shows/2016-2017/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["apocalypse1.jpg", "apocalypse2.jpg", "apocalypse3.jpg", "apocalypse4.jpg", "apocalypse5.jpg", "apocalypse6.jpg"]
       },
       {
         title: "​Nuestros Cuentos (Our Stories) (January 2017)",
         folder: "images/past-shows/2016-2017/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["our1.jpg", "our2.jpg", "our3.jpg", "our4.jpg", "our5.jpg", "our6.jpg", "our7.jpg", "our8.jpg", "our9.jpg", "our10.jpg", "our11.jpg", "our12.jpg", "our13.jpg", "our14.jpg", "our15.jpg", "our16.jpg", "our17.jpg", "our18.jpg", "our19.jpg", "our20.jpg", "our21.jpg", "our22.jpg", "our23.jpg", "our24.jpg"]
       },
       {
         title: "Monty Python's Spamalot: Young@Part (May 2017)",
         folder: "images/past-shows/2016-2017/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["spamalot1.jpg", "spamalot2.jpg", "spamalot3.jpg", "spamalot4.jpg", "spamalot5.jpg", "spamalot6.jpg", "spamalot7.jpg", "spamalot8.jpg", "spamalot9.jpg", "spamalot10.jpg", "spamalot11.jpg", "spamalot12.jpg", "spamalot13.jpg", "spamalot14.jpg", "spamalot15.jpg", "spamalot16.jpg", "spamalot17.jpg", "spamalot18.jpg"]
       },
       {
         title: "Game of Tiaras (Performance 2 Showcase) (May 2017)",
         folder: "images/past-shows/2016-2017/show4/",
         placeholderCount: 21,
-        images: []
+        images: ["game1.jpeg", "game2.jpg", "game3.jpg", "game4.jpg", "game5.jpg", "game6.jpg", "game7.jpg", "game8.jpg", "game9.jpg", "game10.jpg", "game11.jpg", "game12.jpg", "game13.jpg", "game14.jpg", "game15.jpg", "game16.jpg", "game17.jpg", "game18.jpg", "game19.jpg", "game20.jpg", "game21.jpg"]
       }
     ]
    },
@@ -270,25 +270,25 @@ const PAST_SHOWS_YEARS = [
         title: "A Midsummer Night's Dream (October 2017)",
         folder: "images/past-shows/2017-2018/show1/",
         placeholderCount: 21,
-        images: []
+        images: ["midsummer1.jpg", "midsummer2.jpg", "midsummer3.jpg"]
       },
       {
         title: "​I Am (January 2018)",
         folder: "images/past-shows/2017-2018/show2/",
         placeholderCount: 21,
-        images: []
+        images: ["am1.jpg", "am2.jpg"]
       },
       {
         title: "Joseph and the Amazing Technicolor Dreamcoat (May 2018)",
         folder: "images/past-shows/2017-2018/show3/",
         placeholderCount: 21,
-        images: []
+        images: ["joseph1.jpg", "joseph2.jpg", "joseph3.jpg", "joseph4.jpg", "joseph5.jpg", "joseph6.jpg", "joseph7.jpg", "joseph8.jpg", "joseph9.jpg", "joseph10.jpg", "joseph11.jpg"]
       },
       {
         title: "Bedtime Stories (As Told By Our Dad) (Who Messed Them Up) (Performance 2 Showcase) (May 2018)",
         folder: "images/past-shows/2017-2018/show4/",
         placeholderCount: 21,
-        images: []
+        images: ["bed1.jpeg", "bed2.jpg", "bed3.jpg", "bed4.jpg", "bed5.jpg", "bed6.jpg", "bed7.jpg", "bed8.jpg", "bed9.jpg"]
       }
     ]
   },
