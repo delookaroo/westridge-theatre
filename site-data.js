@@ -58,6 +58,240 @@ const CURRENT_SEASON_SHOWS = [
    (While images: [] is empty, the page displays 21 clean placeholder slots.)
    ---------------------------------------------------------------------------- */
 const PAST_SHOWS_YEARS = [
+   {
+    id: "2008-2009",
+    label: "2008 - 2009 School Year",
+    shows: [
+      {
+        title: "Once Upon a Mattress (May 2009)",
+        folder: "images/past-shows/2008-2009/show1/",
+        placeholderCount: 21,
+        images: []
+      }
+    ]
+   },
+   {
+    id: "2009-2010",
+    label: "2009 - 2010 School Year",
+    shows: [
+      {
+        title: "Bocón (January 2010)",
+        folder: "images/past-shows/2009-2010/show1/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "​Into the Woods Jr (May 2010)",
+        folder: "images/past-shows/2009-2010/show2/",
+        placeholderCount: 21,
+        images: []
+      }
+    ]
+   },
+   {
+    id: "2010-2011",
+    label: "2010 - 2011 School Year",
+    shows: [
+      {
+        title: "Nothing Says I Love You Like Bad Poetry (October 2010)",
+        folder: "images/past-shows/2010-2011/show1/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "​The Jellybean Conspiracy (January 2011)",
+        folder: "images/past-shows/2010-2011/show2/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "The Music Man Junior (May 2011)",
+        folder: "images/past-shows/2010-2011/show3/",
+        placeholderCount: 21,
+        images: []
+      }
+    ]
+   },
+   {
+    id: "2011-2012",
+    label: "2011 - 2012 School Year",
+    shows: [
+      {
+        title: "Thank You for Flushing My Head in the Toilet (October 2011)",
+        folder: "images/past-shows/2011-2012/show1/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "​Walk, Don't Ride! (January 2012)",
+        folder: "images/past-shows/2011-2012/show2/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "Seussical the Musical Jr (May 2012)",
+        folder: "images/past-shows/2011-2012/show3/",
+        placeholderCount: 21,
+        images: []
+      }
+    ]
+   },
+   {
+    id: "2012-2013",
+    label: "2012 - 2013 School Year",
+    shows: [
+      {
+        title: "Darcy's Cinematic Life (October 2012)",
+        folder: "images/past-shows/2012-2013/show1/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "​Lilies in the Valley (January 2013)",
+        folder: "images/past-shows/2012-2013/show2/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "Oklahoma (May 2013)",
+        folder: "images/past-shows/2012-2013/show3/",
+        placeholderCount: 21,
+        images: []
+      }
+    ]
+   },
+   {
+    id: "2013-2014",
+    label: "2013 - 2014 School Year",
+    shows: [
+      {
+        title: "Café Murder (October 2013)",
+        folder: "images/past-shows/2013-2014/show1/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "​Gran's Guide to Taking Down an Ogre (February 2014)",
+        folder: "images/past-shows/2013-2014/show2/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "You're a Good Man, Charlie Brown (May 2014)",
+        folder: "images/past-shows/2013-2014/show3/",
+        placeholderCount: 21,
+        images: []
+      }
+    ]
+   },
+   {
+    id: "2014-2015",
+    label: "2014 - 2015 School Year",
+    shows: [
+      {
+        title: "I Hate Shakespeare (October 2014)",
+        folder: "images/past-shows/2014-2015/show1/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "​Unplugged (January 2015)",
+        folder: "images/past-shows/2014-2015/show2/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "Xanadu (May 2015)",
+        folder: "images/past-shows/2014-2015/show3/",
+        placeholderCount: 21,
+        images: []
+      }
+    ]
+   },
+   {
+    id: "2015-2016",
+    label: "2015 - 2016 School Year",
+    shows: [
+      {
+        title: "30 Reasons Not to Be in a Play (October 2015)",
+        folder: "images/past-shows/2015-2016/show1/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "​We Share a Language (February 2016)",
+        folder: "images/past-shows/2015-2016/show2/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "The Lion King Jr (May 2016)",
+        folder: "images/past-shows/2015-2016/show3/",
+        placeholderCount: 21,
+        images: []
+      }
+    ]
+   },
+   {
+    id: "2016-2017",
+    label: "2016 - 2017 School Year",
+    shows: [
+      {
+        title: "10 Ways to Survive the Zombie Apocalypse (October 2016)",
+        folder: "images/past-shows/2016-2017/show1/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "​Nuestros Cuentos (Our Stories) (January 2017)",
+        folder: "images/past-shows/2016-2017/show2/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "Monty Python's Spamalot: Young@Part (May 2017)",
+        folder: "images/past-shows/2016-2017/show3/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "Game of Tiaras (Performance 2 Showcase) (May 2017)",
+        folder: "images/past-shows/2016-2017/show4/",
+        placeholderCount: 21,
+        images: []
+      }
+    ]
+   },
+   {
+    id: "2017-2018",
+    label: "2017 - 2018 School Year",
+    shows: [
+      {
+        title: "A Midsummer Night's Dream (October 2017)",
+        folder: "images/past-shows/2017-2018/show1/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "​I Am (January 2018)",
+        folder: "images/past-shows/2017-2018/show2/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "Joseph and the Amazing Technicolor Dreamcoat (May 2018)",
+        folder: "images/past-shows/2017-2018/show3/",
+        placeholderCount: 21,
+        images: []
+      },
+      {
+        title: "Bedtime Stories (As Told By Our Dad) (Who Messed Them Up) (Performance 2 Showcase) (May 2018)",
+        folder: "images/past-shows/2017-2018/show4/",
+        placeholderCount: 21,
+        images: []
+      }
+    ]
+  },
   {
     id: "2018-2019",
     label: "2018 - 2019 School Year",
