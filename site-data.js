@@ -38,7 +38,7 @@ const CURRENT_SEASON_SHOWS = [
   {
      title: "Willy Wonka Jr",
      auditions: "Monday, January 11 @ 3:45 p.m.\nTuesday, January 12 @ 3:45 p.m.\nAuditions will be held in Room 19 after school.",
-     showDates: "Tuesday, April 27 @ 7 p.m.\nFriday, April 30 @ 7 p.m.\nSaturday, May 1 @ 2 p.m.",
+     showDates: "Tuesday, April 27 @ 7 p.m.\nFriday, April 30 @ 7 p.m.\nSaturday, May 1 @ 7 p.m.",
      posterImage: "images/current-season/willywonka.png" // Example: "images/current-season/spring-showcase.jpg"
   }
 ];
