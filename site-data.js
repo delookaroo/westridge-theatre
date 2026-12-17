@@ -486,7 +486,7 @@ const PAST_SHOWS_YEARS = [
         title: "Willy Wonka Jr (April 2027)",
         folder: "images/past-shows/2026-2027/show3/",
         placeholderCount: 0,
-        images: ["wonka1.png", "wonka2.png"]
+        images: ["wonka1.png", "wonka2.png", "wonka3.png"]
       }
     ]
   }
