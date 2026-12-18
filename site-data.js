@@ -474,13 +474,13 @@ const PAST_SHOWS_YEARS = [
         title: "Too Ghoul for School! (October 2026)",
         folder: "images/past-shows/2026-2027/show1/",
         placeholderCount: 21,
-        images: ["ghoul1.png", "ghoul2.jpg", "ghoul3.jpg", "ghoul4.jpg", "ghoul5.jpg", "ghoul6.jpg", "ghoul7.jpg", "ghoul8.jpg", "ghoul9.jpg", "ghoul10.jpg", "ghoul11.jpg", "ghoul12.jpg", "ghoul13.jpg", "ghoul14.jpg", "ghoul15.jpg", "ghoul16.jpg", "ghoul17.jpg", "ghoul18.jpg", "ghoul19.jpg", "ghoul20.jpg", "ghoul21.jpg"]
+        images: ["ghoul1.png", "ghoul22.jpg", "ghoul23.jpg", "ghoul2.jpg", "ghoul3.jpg", "ghoul4.jpg", "ghoul5.jpg", "ghoul6.jpg", "ghoul7.jpg", "ghoul8.jpg", "ghoul9.jpg", "ghoul10.jpg", "ghoul11.jpg", "ghoul12.jpg", "ghoul13.jpg", "ghoul14.jpg", "ghoul15.jpg", "ghoul16.jpg", "ghoul17.jpg", "ghoul18.jpg", "ghoul19.jpg", "ghoul20.jpg", "ghoul21.jpg"]
       },
       {
         title: "Bad Ideas for Bad Television Shows (November 2026)",
         folder: "images/past-shows/2026-2027/show2/",
         placeholderCount: 21,
-        images: ["ideas1.png", "ideas2.jpg", "ideas3.jpg", "ideas4.png", "ideas5.png", "ideas6.png", "ideas7.png", "ideas8.png", "ideas9.png", "ideas10.png", "ideas11.png", "ideas12.png", "ideas13.png", "ideas14.png", "ideas15.png", "ideas16.png", "ideas17.png", "ideas18.png", "ideas19.png", "ideas20.png", "ideas21.png", "ideas22.png", "ideas23.jpg"]
+        images: ["ideas1.png", "ideas2.jpg", "ideas3.jpg", "ideas24.jpg", "ideas4.png", "ideas5.png", "ideas6.png", "ideas7.png", "ideas8.png", "ideas9.png", "ideas10.png", "ideas11.png", "ideas12.png", "ideas13.png", "ideas14.png", "ideas15.png", "ideas16.png", "ideas17.png", "ideas18.png", "ideas19.png", "ideas20.png", "ideas21.png", "ideas22.png", "ideas23.jpg"]
       },
       {
         title: "Willy Wonka Jr (April 2027)",
