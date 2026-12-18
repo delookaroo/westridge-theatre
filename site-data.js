@@ -450,19 +450,19 @@ const PAST_SHOWS_YEARS = [
         title: "Stage Fright (October 2025)​",
         folder: "images/past-shows/2025-2026/show1/",
         placeholderCount: 21,
-        images: ["fright1.png", "fright2.jpg", "fright3.jpg", "fright4.jpg", "fright5.jpg", "fright6.jpg", "fright7.jpg", "fright8.jpg", "fright9.jpg", "fright10.jpg", "fright11.jpg", "fright12.jpg", "fright13.jpg", "fright14.jpg", "fright15.jpg", "fright16.jpg", "fright17.jpg", "fright18.jpg", "fright19.jpg", "fright20.jpg", "fright21.jpg"]
+        images: ["fright1.png", "fright22.jpg", "fright2.jpg", "fright3.jpg", "fright4.jpg", "fright5.jpg", "fright6.jpg", "fright7.jpg", "fright8.jpg", "fright9.jpg", "fright10.jpg", "fright11.jpg", "fright12.jpg", "fright13.jpg", "fright14.jpg", "fright15.jpg", "fright16.jpg", "fright17.jpg", "fright18.jpg", "fright19.jpg", "fright20.jpg", "fright21.jpg"]
       },
       {
         title: "The Snow Must Go On (December 2025)",
         folder: "images/past-shows/2025-2026/show2/",
         placeholderCount: 21,
-        images: ["snow1.jpg", "snow2.jpg", "snow3.jpg", "snow4.jpg", "snow5.jpg", "snow6.jpg", "snow7.jpg", "snow8.jpg", "snow9.jpg", "snow10.jpg", "snow11.jpg", "snow12.jpg", "snow13.jpg", "snow14.jpg", "snow15.jpg", "snow16.jpg", "snow17.jpg", "snow18.jpg", "snow19.jpg", "snow20.jpg", "snow21.jpg"]
+        images: ["snow1.jpg", "snow22.jpg", "snow2.jpg", "snow3.jpg", "snow4.jpg", "snow5.jpg", "snow6.jpg", "snow7.jpg", "snow8.jpg", "snow9.jpg", "snow10.jpg", "snow11.jpg", "snow12.jpg", "snow13.jpg", "snow14.jpg", "snow15.jpg", "snow16.jpg", "snow17.jpg", "snow18.jpg", "snow19.jpg", "snow20.jpg", "snow21.jpg"]
       },
       {
         title: "Beauty and the Beast Jr (May 2026)​",
         folder: "images/past-shows/2025-2026/show3/",
         placeholderCount: 21,
-        images: ["beast1.png", "beast2.jpg", "beast3.jpg", "beast4.jpg", "beast5.jpg", "beast6.jpg", "beast7.jpg", "beast8.jpg", "beast9.jpg", "beast10.jpg", "beast11.jpg", "beast12.jpg", "beast13.jpg", "beast14.jpg", "beast15.jpg", "beast16.jpg", "beast17.jpg", "beast18.jpg", "beast19.jpg", "beast20.jpg", "beast21.jpg"]
+        images: ["beast1.png", "beast22.jpg", "beast23.jpg", "beast24.jpg", "beast25.jpg", "beast26.jpg", "beast2.jpg", "beast3.jpg", "beast4.jpg", "beast5.jpg", "beast6.jpg", "beast7.jpg", "beast8.jpg", "beast9.jpg", "beast10.jpg", "beast11.jpg", "beast12.jpg", "beast13.jpg", "beast14.jpg", "beast15.jpg", "beast16.jpg", "beast17.jpg", "beast18.jpg", "beast19.jpg", "beast20.jpg", "beast21.jpg"]
       }
     ]
   },
