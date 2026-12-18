@@ -414,7 +414,7 @@ const PAST_SHOWS_YEARS = [
         title: "The Wizard of Oz: Youth Edition (April 2024)",
         folder: "images/past-shows/2023-2024/show3/",
         placeholderCount: 21,
-        images: ["oz1.jpg", "oz2.jpg", "oz3.jpg", "oz4.jpg", "oz5.jpg", "oz6.jpg", "oz7.jpg", "oz8.jpg", "oz9.jpg", "oz10.jpg", "oz11.jpg", "oz12.jpg", "oz13.jpg", "oz14.jpg", "oz15.jpg", "oz16.jpg", "oz17.jpg", "oz18.jpg", "oz19.jpg", "oz20.jpg", "oz21.jpg", "oz22.jpg", "oz23.jpg", "oz24.jpg", "oz25.jpg", "oz26.jpg"]
+        images: ["oz1.jpg", "oz27.jpg", "oz28.jpg", "oz29.jpg", "oz2.jpg", "oz3.jpg", "oz4.jpg", "oz5.jpg", "oz6.jpg", "oz7.jpg", "oz8.jpg", "oz9.jpg", "oz10.jpg", "oz11.jpg", "oz12.jpg", "oz13.jpg", "oz14.jpg", "oz15.jpg", "oz16.jpg", "oz17.jpg", "oz18.jpg", "oz19.jpg", "oz20.jpg", "oz21.jpg", "oz22.jpg", "oz23.jpg", "oz24.jpg", "oz25.jpg", "oz26.jpg"]
       }
     ]
   },
