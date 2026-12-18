@@ -390,7 +390,7 @@ const PAST_SHOWS_YEARS = [
         title: "Shrek the Musical Jr (April 2023)",
         folder: "images/past-shows/2022-2023/show3/",
         placeholderCount: 21,
-        images: ["shrek1.png", "shrek2.jpg", "shrek3.jpg", "shrek5.jpg", "shrek6.jpg", "shrek7.jpg", "shrek8.jpg", "shrek9.jpg", "shrek10.jpg", "shrek11.jpg", "shrek12.jpg", "shrek13.jpg", "shrek14.jpg", "shrek15.jpg", "shrek16.jpg", "shrek17.jpg", "shrek18.jpg", "shrek19.jpg", "shrek20.jpg", "shrek21.jpg", "shrek22.jpg", "shrek23.jpg", "shrek24.jpg"]
+        images: ["shrek1.png", "shrek25.jpg", "shrek26.jpg", "shrek27.jpg", "shrek28.jpg", "shrek29.jpg", "shrek30.jpg", "shrek2.jpg", "shrek3.jpg", "shrek5.jpg", "shrek6.jpg", "shrek7.jpg", "shrek8.jpg", "shrek9.jpg", "shrek10.jpg", "shrek11.jpg", "shrek12.jpg", "shrek13.jpg", "shrek14.jpg", "shrek15.jpg", "shrek16.jpg", "shrek17.jpg", "shrek18.jpg", "shrek19.jpg", "shrek20.jpg", "shrek21.jpg", "shrek22.jpg", "shrek23.jpg", "shrek24.jpg"]
       }
     ]
   },
