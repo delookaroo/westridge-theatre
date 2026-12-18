@@ -174,7 +174,7 @@ const PAST_SHOWS_YEARS = [
         title: "​Gran's Guide to Taking Down an Ogre (February 2014)",
         folder: "images/past-shows/2013-2014/show2/",
         placeholderCount: 21,
-        images: ["gran1.jpg", "gran2.jpg", "gran3.jpg", "gran4.jpg", "gran5.jpg", "gran6.jpg", "gran7.jpg", "gran8.jpg", "gran9.jpg", "gran10.jpg", "gran11.jpg", "gran12.jpg", "gran13.jpg", "gran14.jpg", "gran15.jpg", "gran16.jpg", "gran17.jpg", "gran18.jpg", "gran19.jpg", "gran20.jpg", "gran21.jpg"]
+        images: ["gran1.jpg", "gran2.jpg", "gran3.jpg", "gran4.jpg", "gran5.jpg", "gran6.jpg", "gran7.jpg", "gran8.jpg", "gran9.jpg", "gran10.jpg", "gran11.jpg", "gran12.jpg", "gran13.jpg", "gran14.jpg", "gran15.jpg", "gran16.jpg", "gran17.jpg", "gran18.jpg", "gran19.jpg", "gran22.jfif", "gran20.jpg", "gran21.jpg"]
       },
       {
         title: "You're a Good Man, Charlie Brown (May 2014)",
@@ -222,7 +222,7 @@ const PAST_SHOWS_YEARS = [
         title: "​We Share a Language (February 2016)",
         folder: "images/past-shows/2015-2016/show2/",
         placeholderCount: 21,
-        images: ["share1.jfif", "share2.jpg", "share3.jpg", "share4.jpg", "share5.jpg", "share6.jpg", "share7.jpg", "share8.jpg", "share9.jpg", "share10.jpg", "share11.jpg", "share12.jpg"]
+        images: ["share1.jfif", "share2.jpg", "share3.jpg", "share4.jpg", "share5.jpg", "share6.jpg", "share7.jpg", "share8.jpg", "share9.jpg", "share10.jfif", "share11.jpg", "share13.jfif", "share12.jpg"]
       },
       {
         title: "The Lion King Jr (May 2016)",
@@ -270,7 +270,7 @@ const PAST_SHOWS_YEARS = [
         title: "A Midsummer Night's Dream (October 2017)",
         folder: "images/past-shows/2017-2018/show1/",
         placeholderCount: 21,
-        images: ["midsummer1.jpg", "midsummer2.jpg", "midsummer3.jpg"]
+        images: ["midsummer1.jpg", "midsummer2.jpg", "midsummer3.jpg", "midsummer4.jfif"]
       },
       {
         title: "​I Am (January 2018)",
