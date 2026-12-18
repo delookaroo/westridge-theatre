@@ -4,7 +4,7 @@
    Edit THIS file whenever you want to:
    1. Update the 4 shows, dates, and posters on the Current Season page.
    2. Add a new School Year button + gallery page to Past Shows.
-   3. Update show names and add photo filenames to any school year.
+   3. Update show names and add photo filenames to any school year. 
    ============================================================================ */
 
 /* ----------------------------------------------------------------------------
