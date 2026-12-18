@@ -438,7 +438,7 @@ const PAST_SHOWS_YEARS = [
         title: "Matilda Jr (May 2025)​",
         folder: "images/past-shows/2024-2025/show3/",
         placeholderCount: 21,
-        images: ["matilda1.jpg", "matilda2.png", "matilda3.jpg", "matilda4.jpg", "matilda5.jpg", "matilda6.jpg", "matilda7.jpg", "matilda8.jpg", "matilda9.jpg", "matilda10.jpg", "matilda11.jpg", "matilda12.jpg", "matilda13.jpg", "matilda14.jpg", "matilda15.jpg", "matilda16.jpg", "matilda17.jpg", "matilda18.jpg", "matilda19.jpg", "matilda20.jpg", "matilda21.jpg", "matilda22.jpg", "matilda23.jpg"]
+        images: ["matilda1.jpg", "matilda2.png", "matilda24.png", "matilda3.jpg", "matilda4.jpg", "matilda5.jpg", "matilda6.jpg", "matilda7.jpg", "matilda8.jpg", "matilda9.jpg", "matilda10.jpg", "matilda11.jpg", "matilda12.jpg", "matilda13.jpg", "matilda14.jpg", "matilda15.jpg", "matilda16.jpg", "matilda17.jpg", "matilda18.jpg", "matilda19.jpg", "matilda20.jpg", "matilda21.jpg", "matilda22.jpg", "matilda23.jpg"]
       }
     ]
   },
