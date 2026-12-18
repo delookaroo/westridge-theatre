@@ -366,7 +366,7 @@ const PAST_SHOWS_YEARS = [
         title: "The Little Mermaid Jr (May 2022)",
         folder: "images/past-shows/2021-2022/show3/",
         placeholderCount: 21,
-        images: ["mermaid1.jpg", "mermaid2.jpg", "mermaid3.JPG", "mermaid4.jpg", "mermaid5.jpg", "mermaid6.jpg", "mermaid7.jpg", "mermaid8.jpg", "mermaid9.jpg", "mermaid10.jpg", "mermaid11.jpg", "mermaid12.jpg", "mermaid13.jpg", "mermaid14.jpg", "mermaid15.jpg", "mermaid16.jpg", "mermaid17.jpg", "mermaid18.jpg", "mermaid19.jpg", "mermaid20.jpg", "mermaid21.jpg", "mermaid22.jpg"]
+        images: ["mermaid1.jpg", "mermaid23.png", "mermaid24.jpeg", "mermaid25.png", "mermaid2.jpg", "mermaid3.JPG", "mermaid4.jpg", "mermaid5.jpg", "mermaid6.jpg", "mermaid7.jpg", "mermaid8.jpg", "mermaid9.jpg", "mermaid10.jpg", "mermaid11.jpg", "mermaid12.jpg", "mermaid13.jpg", "mermaid14.jpg", "mermaid15.jpg", "mermaid16.jpg", "mermaid17.jpg", "mermaid18.jpg", "mermaid19.jpg", "mermaid20.jpg", "mermaid21.jpg", "mermaid22.jpg"]
       }
     ]
   },
